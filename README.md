@@ -14,11 +14,11 @@ tiny blobs that care for ur computer.
 
 (he will. everything in there is gone for good, so read his note first.)
 
-**[TinyMem](https://github.com/tinyblobs/TinyMem)** leans out your ram. that's the stuff your pc uses to think.
+**[TinyMem](https://github.com/tinyblobs/TinyMem)** leans out your ram. that's the stuff your pc uses to think. he uses it as a hat.
 > hi. nice to meet you.<br>
 > hi. nice to meet you.
 
-(he uses it as a hat.)
+(he already forgot the first one.)
 
 ### only for my laptop
 
