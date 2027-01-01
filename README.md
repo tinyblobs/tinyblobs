@@ -53,7 +53,7 @@ i love making apps super lean, and then i add whatever my dome thinks is cool. l
 some might replace an app you already use. some are just my own thing. :P
 
 ```
-* all five apps: 195 kb.
+* all five apps: 179 kb.
 * my profile picture: 154 kb.
 * it's one round penguin.
 * worth it :>
