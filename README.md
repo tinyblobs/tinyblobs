@@ -1,4 +1,4 @@
-<img src="blobs.svg" width="100%" alt="five little blobs in two groups. for everyone on windows: TinyMix with headphones, TinyCleaner, who is a recycle bin, and TinyMem, who is tie-dye and wears a stick of ram. only for my laptop: TinyCharge with a plug on his head, and TinyPower with a lightning bolt. next to them is a page from a math notebook, with a penguin drawn on it in pencil.">
+<img src="blobs.svg" width="100%" alt="five little blobs in two groups. for everyone on windows: TinyMix with headphones, TinyCleaner, who is a recycle bin, and TinyMem, who is made of pure light and wears a stick of ram. only for my laptop: TinyCharge with a plug on his head, and TinyPower with a lightning bolt. next to them is a page from a math notebook, with a penguin drawn on it in pencil.">
 
 tiny blobs that care for ur computer.
 
