@@ -173,7 +173,7 @@ text{font:600 16px "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;te
 </g></g>
 
 <text x="88" y="191">TinyMix</text><text x="212" y="191">TinyCleaner</text><text x="336" y="191">TinyMem</text><text x="478" y="191">TinyCharge</text><text x="602" y="191">TinyPower</text><text x="766" y="191">???</text>
-<text class="k" x="88" y="211" style="fill:#aa8cff">38 kb</text><text class="k" x="478" y="211" style="fill:#63dd97">32.5 kb</text><text class="k" x="602" y="211" style="fill:#ffc94d">27 kb</text><text class="k" x="212" y="211" style="fill:#5aa8fb">47.5 kb</text><text class="k" x="336" y="211" style="fill:url(#rb)">34 kb</text><text class="k" x="766" y="211" style="fill:#a9b6dc">only on paper</text>
+<text class="k" x="88" y="211" style="fill:#aa8cff">38 kb</text><text class="k" x="478" y="211" style="fill:#63dd97">32.5 kb</text><text class="k" x="602" y="211" style="fill:#ffc94d">27 kb</text><text class="k" x="212" y="211" style="fill:#5aa8fb">45 kb</text><text class="k" x="336" y="211" style="fill:url(#rb)">34 kb</text><text class="k" x="766" y="211" style="fill:#a9b6dc">only on paper</text>
 <path d="M36 224a6 6 0 0 0 6 6H382a6 6 0 0 0 6-6M428 224a6 6 0 0 0 6 6H646a6 6 0 0 0 6-6" stroke="#4b4853" stroke-width="1.5"/>
 <text class="g" x="212" y="250">for everyone on windows</text><text class="g" x="540" y="250">only for my laptop</text>
 </svg>
